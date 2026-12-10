@@ -1,0 +1,420 @@
+/* =========================
+   SERIE BKT — PALETTE
+   Ispirata all'identità visiva LNPB:
+   verde istituzionale, bianco e accento arancio.
+   ========================= */
+
+:root {
+  --serie-b-dark: #073B2A;
+  --serie-b-green: #35A66F;
+  --serie-b-green-dark: #167A4A;
+  --serie-b-orange: #E58A32;
+  --serie-b-paper: #F4F5F0;
+  --serie-b-paper-hover: #E8EEE8;
+  --serie-b-border: #C9D4CC;
+  --serie-b-ink: #14251C;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--serie-b-dark);
+  color: var(--serie-b-green);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.site-header {
+  height: 72px;
+  padding: 0 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-bottom: 1px solid var(--serie-b-green);
+  background: var(--serie-b-dark);
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--serie-b-green);
+}
+
+nav {
+  display: flex;
+  gap: 34px;
+}
+
+nav a {
+  color: var(--serie-b-green);
+  text-decoration: none;
+
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+
+  transition: color .2s ease;
+}
+
+nav a:hover,
+nav a.active {
+  color: #ffffff;
+}
+
+.search-button {
+  width: 32px;
+  height: 32px;
+
+  border: 1px solid var(--serie-b-green);
+  background: transparent;
+
+  color: var(--serie-b-green);
+  font-size: 19px;
+
+  cursor: pointer;
+}
+
+
+/* =========================
+   LEAGUE SIDEBAR
+========================= */
+
+.league-sidebar {
+  position: fixed;
+
+  top: 90px;
+  right: 18px;
+
+  width: 68px;
+  max-height: calc(100vh - 108px);
+
+  padding: 8px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 5px;
+
+  background: rgba(255,255,255,.96);
+
+  border: 1px solid rgba(255,255,255,.75);
+
+  overflow-y: auto;
+
+  z-index: 900;
+}
+
+.league-team-link {
+  width: 50px;
+  height: 50px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: transparent;
+  border: 1px solid transparent;
+
+  text-decoration: none;
+
+  transition:
+    background .2s ease,
+    border-color .2s ease,
+    transform .2s ease;
+}
+
+.league-team-link img {
+  width: 42px;
+  height: 42px;
+
+  display: block;
+
+  object-fit: contain;
+
+  transition: transform .2s ease;
+}
+
+.league-team-link:hover {
+  background: #f1f0ec;
+  border-color: var(--serie-b-border);
+
+  transform: translateX(-2px);
+}
+
+.league-team-link:hover img {
+  transform: scale(1.08);
+}
+
+.league-team-link.active {
+  background: var(--serie-b-paper-hover);
+  border-color: #111;
+}
+
+.league-team-link.active img {
+  transform: scale(1.05);
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+  width: 100%;
+}
+
+.hero-image {
+  min-height: 560px;
+
+  position: relative;
+
+  display: flex;
+  align-items: flex-end;
+
+  background-image: url("#");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,.78),
+    rgba(0,0,0,.15)
+  );
+}
+
+.hero-content {
+  width: 100%;
+
+  position: relative;
+  z-index: 2;
+
+  padding: 55px 60px;
+
+  display: flex;
+  align-items: center;
+  gap: 28px;
+
+  color: white;
+}
+
+.team-crest {
+  width: 92px;
+  height: 92px;
+  padding: 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(255,255,255,.95);
+  border: 1px solid rgba(255,255,255,.5);
+
+  flex-shrink: 0;
+}
+
+.team-crest img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+}
+
+.hero-kicker {
+  margin-bottom: 10px;
+
+  color: rgba(255,255,255,.7);
+
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  margin: 0;
+
+  font-size: 64px;
+  line-height: .95;
+  font-weight: 500;
+  letter-spacing: -3px;
+}
+
+.hero p {
+  margin: 14px 0 0;
+
+  color: rgba(255,255,255,.72);
+
+  font-size: 13px;
+}
+
+
+/* =========================
+   GENERIC SECTIONS
+========================= */
+
+.section-label {
+  color: var(--serie-b-orange);
+
+  font-size: 9px;
+  letter-spacing: 2px;
+
+  text-transform: uppercase;
+}
+
+
+/* =========================
+   CLUB
+========================= */
+
+.club-section {
+  padding: 90px 60px;
+
+  border-bottom: 1px solid var(--serie-b-green);
+}
+
+.club-content {
+  max-width: 1050px;
+  margin-top: 42px;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+}
+
+.club-content h2 {
+  margin: 0;
+
+  color: var(--serie-b-green);
+
+  font-size: 52px;
+  line-height: .98;
+  font-weight: 500;
+  letter-spacing: -2px;
+}
+
+.club-content p {
+  margin: 0;
+
+  color: var(--serie-b-green);
+
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+
+/* =========================
+   PALMARES
+========================= */
+
+.palmares-section {
+  padding: 80px 60px;
+
+  border-bottom: 1px solid var(--serie-b-green);
+}
+
+.trophy-grid {
+  margin-top: 38px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.trophy-card {
+  min-height: 220px;
+  padding: 25px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  border: 1px solid var(--serie-b-border);
+  background: var(--serie-b-paper);
+}
+
+.trophy-image {
+  width: 75px;
+  height: 105px;
+
+  object-fit: contain;
+}
+
+.trophy-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.trophy-info strong {
+  font-size: 38px;
+  font-weight: 500;
+  letter-spacing: -2px;
+  color: #111;
+}
+
+.trophy-info span {
+  color: #777;
+
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+
+/* =========================
+   OTHER TROPHIES
+========================= */
+
+.other-trophies {
+  margin-top: 18px;
+
+  border: 1px solid var(--serie-b-green);
+}
+
+.other-trophies summary {
+  padding: 20px 22px;
+
+  cursor: pointer;
+  list-style: none;
+
+  color: var(--serie-b-green);
+
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+}
+
+.other-trophies summary::-webkit-details-marker {
+  display: none;
+}
+
+.other-trophies summary span {
+  margin-right: 10px;
+
+  font-size: 15px;
+}
+
+.other-trophies-list {
+  padding: 0 22px 22px;
+
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
